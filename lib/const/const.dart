@@ -1,0 +1,13 @@
+export 'package:flutter/material.dart';
+export 'package:whatsapp_clone/main.dart';
+export 'package:whatsapp_clone/screens/home_page.dart';
+export 'package:whatsapp_clone/const/colors.dart';
+export 'package:whatsapp_clone/whidgets/appBar.dart';
+export 'package:velocity_x/velocity_x.dart';
+export '../whidgets/searchbar.dart';
+export "../screens/communities.dart";
+export "../screens/calls.dart";
+export "../screens/status.dart";
+export '../screens/uers.dart';
+export '../screens/user_profile.dart';
+export '../whidgets/status_container.dart';
