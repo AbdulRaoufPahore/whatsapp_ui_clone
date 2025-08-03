@@ -1,16 +1,26 @@
-# whatsapp_clone
+# WhatsApp UI Clone 💬
 
-A new Flutter project.
+A UI clone of WhatsApp using Flutter. Includes Chat, Status, and Calls screen layouts.
 
-## Getting Started
+## 🎨 Features
+- Chat UI with user bubbles
+- Status screen with stories
+- Calls layout
+- Custom icons and themes
 
-This project is a starting point for a Flutter application.
+## 🛠️ Technologies Used
+- Flutter
+- Material Design
+- Custom Widgets
 
-A few resources to get you started if this is your first Flutter project:
+## 📸 Screenshots
+| Chat Screen | Status Screen | Calls Screen |
+|-------------|---------------|--------------|
+| ![Chat](screenshots/chat.png) | ![Status](screenshots/status.png) | ![Calls](screenshots/calls.png) |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📦 Installation
+```bash
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+git clone https://github.com/AbdulRaoufPahore/whatsapp_ui_clone.git
+flutter pub get
+flutter run
